@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookShelf | Catálogo de Libros</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Navegación principal -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">BookShelf</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="libros.html">Libros</a></li>
+                <li><a href="propuesta.html">Propuesta de valor</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Presentación principal -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="subtitle">Descubre nuevas historias</p>
+
+                <h1>Tu próxima historia comienza aquí</h1>
+
+                <p>
+                    Explora una colección de libros, descubre nuevos autores
+                    y encuentra historias que pueden acompañarte en cada etapa.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="libros.html" class="btn">Explorar libros</a>
+                    <a href="#contacto" class="btn btn-secondary">Contactarme</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="book-icon">📚</div>
+            </div>
+        </section>
+
+        <!-- Presentación / perfil -->
+        <section class="presentation">
+            <div>
+                <p class="section-tag">Sobre BookShelf</p>
+
+                <h2>Un espacio para los amantes de los libros</h2>
+
+                <p>
+                    BookShelf es un catálogo digital pensado para facilitar
+                    la exploración de diferentes obras literarias. El proyecto
+                    permite consultar información de los libros y descubrir
+                    nuevas opciones de lectura de una manera sencilla.
+                </p>
+            </div>
+
+            <div class="profile-card">
+                <div class="profile-image">📖</div>
+
+                <h3>BookShelf</h3>
+
+                <p>
+                    Catálogo digital de libros y recomendaciones
+                    para lectores.
+                </p>
+            </div>
+        </section>
+
+        <!-- Biografía -->
+        <section class="biography">
+            <p class="section-tag">Nuestra historia</p>
+
+            <h2>Biografía</h2>
+
+            <div class="bio-grid">
+
+                <article class="bio-card">
+                    <h3>01. Pasión</h3>
+
+                    <p>
+                        La lectura permite conocer nuevas perspectivas,
+                        culturas e historias a través de diferentes autores.
+                    </p>
+                </article>
+
+                <article class="bio-card">
+                    <h3>02. Exploración</h3>
+
+                    <p>
+                        BookShelf busca reunir diferentes géneros y autores
+                        para facilitar la búsqueda de nuevas lecturas.
+                    </p>
+                </article>
+
+                <article class="bio-card">
+                    <h3>03. Descubrimiento</h3>
+
+                    <p>
+                        Cada libro puede representar una nueva experiencia,
+                        una idea diferente o una historia para recordar.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Redes sociales -->
+        <section class="social">
+            <p class="section-tag">Síguenos</p>
+
+            <h2>Redes sociales</h2>
+
+            <div class="social-links">
+                <a href="#" target="_blank">Instagram</a>
+                <a href="#" target="_blank">Facebook</a>
+                <a href="#" target="_blank">Goodreads</a>
+            </div>
+        </section>
+
+        <!-- Formulario de contacto -->
+        <section id="contacto" class="contact">
+
+            <div class="contact-info">
+                <p class="section-tag">Contacto</p>
+
+                <h2>¿Tienes una recomendación?</h2>
+
+                <p>
+                    Cuéntanos qué libro estás buscando o comparte una
+                    propuesta relacionada con el mundo de la lectura.
+                </p>
+            </div>
+
+            <form id="contactForm">
+
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        maxlength="20"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="apellidos">Apellidos</label>
+
+                    <input
+                        type="text"
+                        id="apellidos"
+                        name="apellidos"
+                        maxlength="20"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">Teléfono</label>
+
+                    <input
+                        type="tel"
+                        id="telefono"
+                        name="telefono"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="descripcion">Descripción del proyecto</label>
+
+                    <textarea
+                        id="descripcion"
+                        name="descripcion"
+                        rows="5"
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="btn">
+                    Enviar formulario
+                </button>
+
+                <p id="mensajeGracias" class="success-message"></p>
+
+            </form>
+        </section>
+
+        <!-- Testimonios -->
+        <section class="testimonials">
+
+            <p class="section-tag">Opiniones</p>
+
+            <h2>Lo que dicen nuestros lectores</h2>
+
+            <div class="testimonial-grid">
+
+                <article class="testimonial">
+                    <p>
+                        "Una forma sencilla de encontrar nuevos libros
+                        para leer."
+                    </p>
+                    <h4>— Laura</h4>
+                </article>
+
+                <article class="testimonial">
+                    <p>
+                        "Me gusta poder consultar la información de cada
+                        libro rápidamente."
+                    </p>
+                    <h4>— Andrés</h4>
+                </article>
+
+                <article class="testimonial">
+                    <p>
+                        "La propuesta es interesante y fácil de utilizar."
+                    </p>
+                    <h4>— Camila</h4>
+                </article>
+
+                <article class="testimonial">
+                    <p>
+                        "Encontré varios autores que no conocía."
+                    </p>
+                    <h4>— Sebastián</h4>
+                </article>
+
+                <article class="testimonial">
+                    <p>
+                        "El catálogo hace que explorar libros sea mucho más
+                        cómodo."
+                    </p>
+                    <h4>— Mariana</h4>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>© 2026 BookShelf — Catálogo de libros</p>
+
+        <p>
+            Un espacio para descubrir nuevas historias.
+        </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
