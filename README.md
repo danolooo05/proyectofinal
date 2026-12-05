@@ -98,7 +98,8 @@ bookshelf/
 ├── js/
 │   ├── main.js       → validación del formulario de contacto
 │   └── libros.js     → datos, filtros, paginación y detalle del catálogo
-└── img/              → imágenes del proyecto
+└── img/
+    └── perfil.svg    → imagen del perfil (logo de BookShelf)
 ```
 
 ### Tecnologías

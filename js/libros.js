@@ -385,7 +385,12 @@ cerrarDetalle.addEventListener("click", function() {
 // Iniciamos el catálogo
 async function iniciarCatalogo() {
 
-    await cargarLibros();
+    listaLibros.innerHTML = "<p>Cargando libros...</p>";
+
+    // Esperamos la respuesta de la promesa y usamos sus datos
+    const datos = await cargarLibros();
+
+    librosFiltrados = [...datos];
 
     mostrarLibros();
 }
