@@ -156,3 +156,11 @@ bookshelf/
 2. Envía el formulario con datos válidos: aparece el mensaje de agradecimiento.
 3. En **Libros** se cargan las tarjetas, funcionan los filtros y la paginación, y "Ver detalles" abre el panel lateral.
 4. En **Propuesta de valor** se ven las secciones y los enlaces funcionan.
+
+## Cambios recientes
+- Se agregaron los estilos del catálogo: tarjetas, paginación, filtros y panel lateral de detalle.
+- Se añadió la imagen del perfil (img/perfil.svg) en el home.
+- Se agregó el enlace "Contacto" al menú de la vista de libros.
+- Las redes sociales ahora tienen enlaces.
+- El catálogo ahora usa el resultado de la Promesa y muestra "Cargando libros...".
+- Se eliminó el archivo vacío js/contacto.js.
