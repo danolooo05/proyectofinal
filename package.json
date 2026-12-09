@@ -1,0 +1,26 @@
+{
+  "name": "bookshelf-pruebas",
+  "version": "1.0.0",
+  "description": "Pruebas unitarias de la lógica de negocio de BookShelf (catálogo de libros)",
+  "main": "src/logica.js",
+  "scripts": {
+    "test": "jest",
+    "coverage": "jest --coverage"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "src/logica.js"
+    ],
+    "coverageDirectory": "coverage",
+    "coverageReporters": [
+      "text",
+      "html",
+      "lcov"
+    ]
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
